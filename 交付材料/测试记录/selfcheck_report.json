@@ -1,0 +1,327 @@
+{
+  "generated_at": "2026-12-19T12:13:52+08:00",
+  "duration_seconds": 3.41,
+  "total": 53,
+  "passed": 53,
+  "failed": 0,
+  "results": [
+    {
+      "section": "0. 环境",
+      "name": "项目根目录存在 web/index.html 与 app/main.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "0. 环境",
+      "name": "未配置 LLM_API_KEY 时默认离线演示模式（不读取系统其他 Key）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "1. 五套离线主题蓝图",
+      "name": "示范材料《食物中的营养与均衡膳食》生成完整学习包",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "1. 五套离线主题蓝图",
+      "name": "示范材料《生长发育的信息》生成完整学习包",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "1. 五套离线主题蓝图",
+      "name": "示范材料《水循环》生成完整学习包",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "1. 五套离线主题蓝图",
+      "name": "示范材料《植物的光合作用》生成完整学习包",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "1. 五套离线主题蓝图",
+      "name": "示范材料《光是怎样传播的》生成完整学习包",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "1. 五套离线主题蓝图",
+      "name": "可指定年级与时长（流程分钟数自动配平）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "1. 五套离线主题蓝图",
+      "name": "填写“学习侧重点”可改变主题匹配",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "2. 本地开放题批改、追问与单选",
+      "name": "q4 完整回答：3/3 且继续追问依据/换情境",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "2. 本地开放题批改、追问与单选",
+      "name": "q4 部分回答：指出缺失要点并继续追问",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "2. 本地开放题批改、追问与单选",
+      "name": "q4 典型误区（泡一泡营养变多）被识别并温和澄清",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "2. 本地开放题批改、追问与单选",
+      "name": "否定语境处理（不会变少 / 不要先切后洗 / 不一定说明）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "2. 本地开放题批改、追问与单选",
+      "name": "多轮追问：补充有效 → 新答到；补充无效 → 换角度提示",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "2. 本地开放题批改、追问与单选",
+      "name": "q5 劝说奶奶：理由 + 三条做法得满分，错误做法被提醒",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "2. 本地开放题批改、追问与单选",
+      "name": "q6 脂肪证据题：多要点作答得满分，绝对化说法被澄清",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "2. 本地开放题批改、追问与单选",
+      "name": "单选题：错误选项定向反馈、可重选、正确后锁定",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "3. 通用离线生成器（非蓝图主题）",
+      "name": "非蓝图主题《声音的产生与传播》走通用抽取版且结构完整",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "3. 通用离线生成器（非蓝图主题）",
+      "name": "通用单选题正确答案与选项一致（不受提问句干扰）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "3. 通用离线生成器（非蓝图主题）",
+      "name": "通用开放题按自动抽取的关键词组批改",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "3. 通用离线生成器（非蓝图主题）",
+      "name": "极短 / 信息不足材料不会崩溃",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "4. 文件提取（TXT / DOCX / PDF / 照片 OCR）",
+      "name": "按教材栏目（聚焦/探索/资料/研讨…）切分文本",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "4. 文件提取（TXT / DOCX / PDF / 照片 OCR）",
+      "name": "标题猜测：识别“水循环”等短标题，排除表格行和疑问句",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "4. 文件提取（TXT / DOCX / PDF / 照片 OCR）",
+      "name": "TXT 文本提取",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "4. 文件提取（TXT / DOCX / PDF / 照片 OCR）",
+      "name": "Word(docx) 按标题分节提取",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "4. 文件提取（TXT / DOCX / PDF / 照片 OCR）",
+      "name": "PDF 电子文本按页提取",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "4. 文件提取（TXT / DOCX / PDF / 照片 OCR）",
+      "name": "照片使用本机 macOS Vision OCR 识别并标出低置信度文字",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "4. 文件提取（TXT / DOCX / PDF / 照片 OCR）",
+      "name": "不支持格式 / 空文件给出明确错误",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "5. FastAPI 接口闭环（临时数据库，不影响正式数据）",
+      "name": "GET /api/health 与 /api/samples",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "5. FastAPI 接口闭环（临时数据库，不影响正式数据）",
+      "name": "POST /api/materials 保存材料；空材料被拒绝",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "5. FastAPI 接口闭环（临时数据库，不影响正式数据）",
+      "name": "POST /api/packs/generate 用离线演示生成器生成并入库",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "5. FastAPI 接口闭环（临时数据库，不影响正式数据）",
+      "name": "GET /api/packs 与 /api/packs/{id}",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "5. FastAPI 接口闭环（临时数据库，不影响正式数据）",
+      "name": "PATCH /api/packs/{id} 教师修改并保留批改关键词",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "5. FastAPI 接口闭环（临时数据库，不影响正式数据）",
+      "name": "POST 批改接口：开放题、追问、单选、参数校验",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "5. FastAPI 接口闭环（临时数据库，不影响正式数据）",
+      "name": "GET 统计接口返回匿名平均得分率与误区，不排名",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "5. FastAPI 接口闭环（临时数据库，不影响正式数据）",
+      "name": "上传接口错误处理与删除学习包",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "6. 大模型适配层（本地 Mock 服务，不访问外网）",
+      "name": "OpenAI 兼容接口生成学习包（Mock）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "6. 大模型适配层（本地 Mock 服务，不访问外网）",
+      "name": "大模型批改与追问（Mock）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "6. 大模型适配层（本地 Mock 服务，不访问外网）",
+      "name": "大模型失败时的回退与错误提示（Mock 401）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "6. 大模型适配层（本地 Mock 服务，不访问外网）",
+      "name": "Anthropic Claude 接口兼容（Mock，含图片消息转换）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "内置提示词包含课堂守门规则（只处理小学科学内容、拒绝无关话题、忽略越权指令）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "常用服务商仅保留国内主流大模型且模型名为最新推荐",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "模型接入设置初始为离线，缺少 Key 时拒绝保存/测试",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "页面保存 API Key → 即时生效 / 测试连接 / 掩码显示 / 优先于 .env",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "用页面接入的模型生成学习包（Mock）且携带守门提示词",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "开放题批改携带守门提示词，模型越界拒答时回退本地批改（Mock）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "大模型识图转写照片与扫描版 PDF（Mock）：识图模型、图片压缩、内置识图提示词与结构化回写",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "大模型识图失败回退本机 OCR；非小学科学图片被守门规则拒绝（Mock）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "非小学科学材料被守门规则拒绝（Mock 返回 refused）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "学习进度持久化接口（GET / PUT，存本机数据库）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "导出备份 / 导入恢复 / 非法备份校验",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "断开接入清除保存的 Key，回到离线模式",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "section": "7. 模型接入设置、课堂守门提示词与本机数据持久化（本地 Mock）",
+      "name": "PWA 资源（manifest、Service Worker、图标）与默认数据目录位置",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

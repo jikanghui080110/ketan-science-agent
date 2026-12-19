@@ -1,0 +1,18 @@
+# 本机数据与密钥（不要上传）
+.env
+.env.*
+!.env.example
+data/
+.venv/
+venv/
+uploads/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# 本地编辑器 / 预览配置
+.claude/

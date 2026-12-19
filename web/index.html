@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="科探：把小学科学课本照片、PDF 或文字，变成可交互的在线学习资料。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="科探">
+  <title>科探 · 小学科学互动学习智能体</title>
+  <meta name="theme-color" content="#1f6650">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/png" href="/static/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="brand" id="brand-home" type="button" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">🔬</span>
+        <span class="brand-text">
+          <strong>科探</strong>
+          <small>小学科学互动学习智能体</small>
+        </span>
+      </button>
+      <div class="header-right">
+        <button type="button" class="btn btn-primary btn-sm" id="btn-install-pwa" data-action="install-pwa" hidden title="把科探安装到桌面 / 程序坞，像独立软件一样打开">📲 安装应用</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-llm-settings" title="填写 API Key，接入 DeepSeek / 通义千问 / 豆包 / Kimi / 智谱等国内主流大模型">⚙️ 接入大模型</button>
+        <span id="mode-badge" class="mode-badge" title="当前生成引擎状态">检测引擎中…</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="view-home" class="view" aria-label="新建学习包"></section>
+    <section id="view-draft" class="view" aria-label="确认材料内容" hidden></section>
+    <section id="view-pack" class="view" aria-label="互动学习包" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>科探 Demo · 覆盖小学科学 1—6 年级</span>
+      <span>离线演示生成器无需 API Key；配置 <code>.env</code> 后自动接入大模型。</span>
+    </div>
+  </footer>
+
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <div id="modal-root"></div>
+
+  <div id="loading-overlay" class="loading-overlay" hidden role="alertdialog" aria-modal="true" aria-labelledby="loading-title">
+    <div class="loading-box">
+      <div class="spinner" aria-hidden="true"></div>
+      <h2 id="loading-title">正在生成学习包…</h2>
+      <p id="loading-desc">正在分析材料，设计案例、互动和分层问题。</p>
+      <p class="loading-tip" id="loading-tip"></p>
+      <p class="loading-elapsed" id="loading-elapsed"></p>
+    </div>
+  </div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
