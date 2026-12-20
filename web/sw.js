@@ -3,7 +3,7 @@
  * - /api/ 与 /uploads/ 始终走网络（由本机后台处理），不做缓存；
  * - 静态资源用“网络优先、失败读缓存”，保证本机后台运行时总是拿到最新文件。
  */
-const CACHE_NAME = 'ketan-shell-v1';
+const CACHE_NAME = 'ketan-shell-v2';
 const PRECACHE = [
   '/',
   '/manifest.webmanifest',
